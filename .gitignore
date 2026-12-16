@@ -1,0 +1,14 @@
+*
+!.gitignore
+!README.md
+!SECURITY.md
+!index.html
+!timer.py
+!test.cjs
+!LICENSE
+!make_bell.py
+!main.py
+!classroom.py
+!build.py
+!requirements.txt
+!test_classroom.py
